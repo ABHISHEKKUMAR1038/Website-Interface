@@ -1,0 +1,247 @@
+.top-nav a
+{
+	text-decoration: none;
+	color: black;
+}
+.top-nav .btn
+{
+	background-color: #ff5722;
+	color: white;
+	font-weight: 600;
+}
+.top-nav .fb
+{
+	color: #337ab7;
+	font-size: 23px;
+}
+.top-nav .insta
+{
+	background-color: #EC2109;
+	color: white;
+	font-size: 21px;
+	border: 2px solid #EC2109;
+	border-radius: 2px;
+}
+.top-nav .twit
+{
+	background-color: #337ab7;
+	color: white;
+	font-size: 19px;
+	border: 2px solid #337ab7;
+	border-radius: 2px;
+}
+.top-nav .yt
+{
+	color: red;
+	background-color: white;
+	font-size: 23px;
+	border-radius: 3px;
+
+}
+.top-nav i
+{
+	color: #ff5722;
+}
+
+ .nav img
+ {
+ 	width: 260px;
+	height: 80px;	
+ }
+ .mynavbar 
+ {
+ 	margin-left: 18%;
+ }
+ .navbar
+ {
+ 	background-color: rgba(0, 0, 0, 0.35);
+ 	width: 100%;
+ }
+ .nav
+{
+	position: sticky;
+	z-index: 11;
+	top: 0px;
+	background-color:black;
+	box-shadow: 0px 1px 15px 0px gray;
+}
+ .mynavbar .nav-link
+ {
+ 	font-size: 15px;
+	font-weight: 600;
+	margin-left: 25px;
+	color: white;
+ }
+
+ .mynavbar a:hover
+ {
+ 	transition: 0.5s;
+ 	color: #ff5722;
+ }
+ .dropdown:hover .dropdown-menu
+ {
+ 	display: block;
+ }
+ .dropdown-menu
+ {
+ 	margin-left: 30px;
+ }
+ @media screen and (max-width: 575px)
+ {
+ 	.mynavbar
+ 	{
+ 		
+ 		text-align: right;
+ 	}
+ 	.top-nav
+ 	{
+ 		margin-top: -200px;
+ 		visibility: hidden;
+ 	}
+ }
+
+.about h2
+{
+position: relative;
+z-index: 5;
+top: -125px;
+color: white;
+font: 700;
+}
+.about img
+{
+   height: 200px;
+   width: 100%;
+}
+.form h2
+{
+	font-weight: 700;
+}
+.form h2 span
+{
+	color: #ff5722;
+}
+form .frm
+{
+	padding-left: 38px;
+	padding-right: 38px;
+	margin-top:30px;
+	height: 60px;
+	border-radius: 5px;
+	border: 1px solid grey;
+}
+textarea
+{
+	width: 100%;
+	margin-top: 30px;
+	border-radius: 5px;
+	border: 1px solid grey;
+}
+
+button
+{
+	background-color: #ff5722;
+	color: white;
+	border: 2px solid white;
+	border-radius: 6px;
+	padding-left: 15px;
+	padding-right: 15px;
+	font-size: 14px;
+    line-height: 46px;
+    font-weight: 700;
+}
+.footer
+{
+	color: white;
+	background-color: #14141f;
+}
+/*.footer p,.footer li 
+{
+	opacity: 0.8;
+}*/
+.footer h5
+{
+	font-weight: 700;
+}
+.footer-title
+{
+	margin-top: 60px;
+	margin-bottom: 30px;
+}
+.footer li
+{
+	list-style: none;
+	line-height: 26px;
+}
+.readmore
+{
+	color: #ff3300;
+	font-weight: 700;
+	cursor: pointer;
+}
+.readmore i
+{
+	padding-left: 10px;
+}
+.footer li i,.last-footer-div i
+{
+	padding-right: 15px;
+}
+.footer li:hover
+{
+	color: #ff3300;
+	cursor: pointer;
+}
+.last-footer-div i
+{
+  color: #ff3300;
+}
+.last-footer-div p 
+{
+	padding-bottom: 10px;
+	border-bottom: 1px solid white;
+}
+.last-footer
+{
+	padding: 10px;
+	border-top: 1px groove white;
+}
+.last-footer span
+{
+	color: #ff3300;
+	font-weight: 600;
+}
+.last-div
+{
+	text-align: right;
+}
+
+body
+{
+	position: relative;
+}
+.fixed-icon  
+{
+	z-index: 1000;
+	right: 25px;
+	bottom: 20px;
+	position: fixed;
+}
+.fixed-icon i
+{
+	height: 50px;
+	width: 50px;
+	font-size: 30px;
+	cursor: pointer;
+	border-radius: 50%;
+	background-color: #009933;
+	text-align: center;
+	padding-top: 11px;
+	outline: 1px solid white;
+	color: white;
+}
+.fixed-icon i:hover
+{
+	outline: 2px solid #ff3300;
+	transition: 0.5s;
+}
